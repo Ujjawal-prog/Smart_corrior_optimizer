@@ -1,0 +1,46 @@
+====================================================================
+             SMART COURIER PLANNING & OPTIMIZATION
+====================================================================
+Depot: DEPOT | Vehicle capacity: 12.0 kg
+Total incoming parcels: 7
+
+[1] PARCEL PRIORITIZATION — Merge Sort
+  P104 | deadline 09:30 | priority 3 | 2.0 kg | value 60 | destination D
+  P102 | deadline 09:45 | priority 4 | 3.0 kg | value 70 | destination B
+  P106 | deadline 10:00 | priority 5 | 3.5 kg | value 85 | destination F
+  P101 | deadline 10:30 | priority 5 | 4.0 kg | value 90 | destination A
+  P103 | deadline 11:00 | priority 5 | 5.0 kg | value 100 | destination C
+  P105 | deadline 12:00 | priority 4 | 6.0 kg | value 110 | destination E
+  P107 | deadline 13:00 | priority 2 | 2.5 kg | value 55 | destination G
+
+[2] OPTIMAL TRIP LOAD — 0/1 Knapsack DP
+  Selected: P104, P106, P101, P107
+  Load: 12.0/12.0 kg
+  Total value score: 290
+
+[3] SHORTEST PATHS — Dijkstra
+  DEPOT -> A: 4.0 km
+  DEPOT -> D: 5.0 km
+  DEPOT -> F: 12.0 km
+  DEPOT -> G: 13.0 km
+
+[4] MULTI-STOP ROUTE — Nearest Neighbor TSP approximation
+  Route: DEPOT -> A -> D -> F -> G -> DEPOT
+  Approximate round-trip distance: 30.0 km
+
+[5] SUMMARY
+  Parcels selected: 4/7
+  Vehicle utilization: 100.0%
+  Note: Nearest Neighbor is an approximation, not a guaranteed optimal TSP tour.
+====================================================================
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

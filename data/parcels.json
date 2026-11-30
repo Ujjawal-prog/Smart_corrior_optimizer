@@ -1,0 +1,65 @@
+[
+  {
+    "id": "P101",
+    "customer": "Aarav",
+    "destination": "A",
+    "weight": 4.0,
+    "value": 90,
+    "priority": 5,
+    "deadline": "10:30"
+  },
+  {
+    "id": "P102",
+    "customer": "Diya",
+    "destination": "B",
+    "weight": 3.0,
+    "value": 70,
+    "priority": 4,
+    "deadline": "09:45"
+  },
+  {
+    "id": "P103",
+    "customer": "Kabir",
+    "destination": "C",
+    "weight": 5.0,
+    "value": 100,
+    "priority": 5,
+    "deadline": "11:00"
+  },
+  {
+    "id": "P104",
+    "customer": "Meera",
+    "destination": "D",
+    "weight": 2.0,
+    "value": 60,
+    "priority": 3,
+    "deadline": "09:30"
+  },
+  {
+    "id": "P105",
+    "customer": "Ishaan",
+    "destination": "E",
+    "weight": 6.0,
+    "value": 110,
+    "priority": 4,
+    "deadline": "12:00"
+  },
+  {
+    "id": "P106",
+    "customer": "Anaya",
+    "destination": "F",
+    "weight": 3.5,
+    "value": 85,
+    "priority": 5,
+    "deadline": "10:00"
+  },
+  {
+    "id": "P107",
+    "customer": "Reyansh",
+    "destination": "G",
+    "weight": 2.5,
+    "value": 55,
+    "priority": 2,
+    "deadline": "13:00"
+  }
+]
